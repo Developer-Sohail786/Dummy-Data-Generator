@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dummy Data Generator</title>
+  </head>
+   <body>
+    
+    <button class="btn">Insert Data</button>
+  </body>
+  <script>
+    let btn = document.querySelector(".btn");
+    btn.addEventListener("click", insertData);
+
+    async function insertData() {
+       const res = await fetch("http://localhost:3002/insert");
+      const data = await res.text();
+      console.log(data);
+    }
+  </script>
+</html>
+
+<!-- Write CSS in tailwind for practice -->
